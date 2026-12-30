@@ -1,0 +1,27 @@
+{
+  "name": "fsd_cse15",
+  "version": "1.0.0",
+  "description": "Full Stack Development laboratory repository.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DIBANSHI/FSD_CSE15.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DIBANSHI/FSD_CSE15/issues"
+  },
+  "homepage": "https://github.com/DIBANSHI/FSD_CSE15#readme",
+  "dependencies": {
+    "jsonfile": "^6.2.1",
+    "moment": "^2.31.0",
+    "simple-git": "^4.3.0"
+  }
+}
