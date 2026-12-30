@@ -52,3 +52,25 @@ body{
     color: gray;
     font-size: 14px;
 }
+/* FSD Lab Landing Page */
+
+.lab-header {
+    background-color: #1e293b;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.lab-main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.lab-footer {
+    text-align: center;
+    padding: 15px;
+    color: #334155;
+}
